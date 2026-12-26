@@ -1,0 +1,74 @@
+:root {
+  /* Brand Palette — Deep Navy, White, Silver & Vibrant Orange */
+  --navy-950: #040E1C;
+  --navy-900: #07182E;
+  --navy-850: #0B2240;
+  --navy-800: #102E56;
+  --navy-700: #184273;
+  --navy-600: #235894;
+  --slate-blue: #3B6A9C;
+
+  --orange-600: #EA580C;
+  --orange-500: #F97316;
+  --orange-400: #FB923C;
+  --orange-300: #FDBA74;
+  --orange-100: #FFEDD5;
+  --orange-50: #FFF7ED;
+
+  --white: #FFFFFF;
+  --silver-50: #F8FAFC;
+  --silver-100: #F1F5F9;
+  --silver-200: #E2E8F0;
+  --silver-300: #CBD5E1;
+  --silver-400: #94A3B8;
+  --silver-500: #64748B;
+  --silver-600: #475569;
+  --silver-700: #334155;
+  --silver-800: #1E293B;
+
+  /* Semantic Status Colors */
+  --success: #10B981;
+  --success-bg: #ECFDF5;
+  --success-text: #065F46;
+  --warning: #F59E0B;
+  --warning-bg: #FFFBEB;
+  --warning-text: #92400E;
+  --danger: #EF4444;
+  --danger-bg: #FEF2F2;
+  --danger-text: #991B1B;
+  --info: #0EA5E9;
+  --info-bg: #F0F9FF;
+  --info-text: #075985;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Shadows & Glass */
+  --shadow-xs: 0 1px 2px rgba(7, 24, 46, 0.05);
+  --shadow-sm: 0 4px 12px rgba(7, 24, 46, 0.06);
+  --shadow-md: 0 12px 30px rgba(7, 24, 46, 0.10);
+  --shadow-lg: 0 22px 55px rgba(7, 24, 46, 0.16);
+  --shadow-xl: 0 32px 80px rgba(4, 14, 28, 0.34);
+  --shadow-orange: 0 12px 28px rgba(249, 115, 22, 0.32);
+
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-bg-strong: rgba(11, 34, 64, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-light: rgba(255, 255, 255, 0.86);
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --container-max: 1280px;
+  --header-height: 78px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
